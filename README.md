@@ -2,7 +2,7 @@
 
 Toronto. [basheerali.com](https://www.basheerali.com)
 
-Founder of [Craftpine](https://www.craftpine.com). Senior - Data Quality (STEM) at [Cohere](https://cohere.com) through Jul 2026.
+Technical Lead at [Craftpine](https://www.craftpine.com). Senior - Data Quality (STEM) at [Cohere](https://cohere.com) through Jul 2026.
 
 - Email: [ali@basheerali.com](mailto:ali@basheerali.com)
 - LinkedIn: [linkedin.com/in/ali-basheer](https://www.linkedin.com/in/ali-basheer)
